@@ -52,3 +52,13 @@ PROBLEMS = [
     ("P3", f3, g3, df3, 2, 4.5, 4.5),
     ("P4", f4, g4, df4, -1, 9, 5),
 ]
+
+import cmath
+
+def f2_c(x):
+    return cmath.exp(-x) - 3*x
+
+def f4_c(x):
+    return cmath.atan(x - 3)
+
+MULLER_F = {"P1": f1, "P2": f2_c, "P3": f3, "P4": f4_c}
